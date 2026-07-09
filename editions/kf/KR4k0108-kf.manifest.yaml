@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0108/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0108/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0108_000-kf.yaml, hash: 'sha256:4b6ea167acad96b3fbc6e80d4bc91fd1db81d6050b59c5e36e629d123977b458'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0108_000-kf.markers.yaml, hash: 'sha256:db8c64498c44e0607a2ca2ae1b122ea321b645d09237e4c1ac72c9cebe8174a2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0108_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 33925
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 發財秘訣
+  identifiers:
+    krp: KR4k0108
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0108.xml
+  edition:
+    short: kf
+hash: sha256:9b861629d81932f489ffc4151f7bf293a93028aa6c0408a046ac0a61cf85f850
